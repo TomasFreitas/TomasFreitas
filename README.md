@@ -2,7 +2,9 @@
 
 # Tomás Freitas
 
-**Desenvolvedor e capitão da Equipe Ares de Robótica, no IFPB Campus Cajazeiras.**
+**Engenheiro de software e competidor internacional de robótica.**
+
+[![Ver portfólio](https://img.shields.io/badge/VER_PORTF%C3%93LIO-tomasfreitas.github.io-7fb2ff?style=for-the-badge)](https://tomasfreitas.github.io/)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
 
@@ -10,7 +12,7 @@
 
 ## Sobre mim
 
-Sou capitão e engenheiro da Equipe Ares, onde participei da conquista do bicampeonato estadual da OBR e da classificação para o ITR Chile 2026.
+Engenheiro de software no Consultor.app. Capitão da Equipe Ares de Robótica, campeão sul-americano e com mais de 30 títulos na robótica.
 
 ## Projetos
 
