@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Engenheiro de software no Consultor.app. Capitão da Equipe Ares de Robótica, com 27 títulos de campeão, três deles no International Tournament of Robots do Chile em 2026.
+Engenheiro de software no Consultor.app. Capitão da Equipe Ares de Robótica, com 28 títulos de campeão, três deles no International Tournament of Robots do Chile em 2026.
 
 ## Projetos
 
