@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Engenheiro de software no Consultor.app. Capitão da Equipe Ares de Robótica, campeão sul-americano e com mais de 30 títulos na robótica.
+Engenheiro de software no Consultor.app. Capitão da Equipe Ares de Robótica, com 24 títulos de campeão, três deles no International Tournament of Robots do Chile em 2026.
 
 ## Projetos
 
